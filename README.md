@@ -7,10 +7,6 @@
 </p>
 
 <p align="center">
-  <img src="assets/status.svg" alt="Currently building InsightFlow" height="44" />
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/swarada-deshpande-811093326/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="52" /></a>
   &nbsp;
   <a href="https://github.com/swaradadeshpande"><img src="assets/btn-github.svg" alt="GitHub" height="52" /></a>
