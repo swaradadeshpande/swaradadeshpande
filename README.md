@@ -24,7 +24,7 @@
 
 I'm **Swarada**, a Computer Science student who enjoys moving between analytical problem-solving and building things people can actually use. My interests sit around **AI/ML, Data Science and full-stack development** — with a creative side that cares about how the final experience comes together.
 
-> **CURRENT FOCUS —** building stronger foundations: DSA, Python backend development, databases, practical ML and better software engineering habits.
+> **CURRENT FOCUS —** building stronger foundations: DSA, databases, practical ML and better software engineering habits.
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
