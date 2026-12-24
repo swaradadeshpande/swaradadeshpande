@@ -1,26 +1,99 @@
-## Hi there, I'm Swarada 👋
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Swarada Deshpande — Developer Studio" width="100%" />
+</p>
 
-# 💫 About Me: 
-I'm Swarada Deshpande , passionate and dedicated Third year Computer Science Engineering student with a genuine interest in technology.
+<p align="center">
+  <strong>COMPUTER SCIENCE · AI/ML · SOFTWARE DEVELOPMENT</strong><br/>
+  <sub>I build the logic. I care about the experience.</sub>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/swarada-deshpande-811093326/">LINKEDIN</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/swaradadeshpande">GITHUB</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/swaradadeshpande?tab=repositories">ALL PROJECTS</a>
+</p>
+
 ---
-📖 Focus: Currently deep-diving into Data, Artificial Intelligence and Machine Learning.<br>🎓 Education: Third Year B.Tech in Computer Engineering at Marathwada Mitra Mandal's College Of Engineering, Pune.<br>💻 Experience: Intern @ Infosys Springboard. Ex- Data Analytics Intern @ Cognifyz Technologies.<br>🎨 Creative: Creative Head  @ CSI MMCOE SB. Video Editing and Design work for college-level flagship events.
 
-# 🏆 Achievements: 
+### 01 / A LITTLE CONTEXT
 
-- 2nd prize (1st Runner-up) at IntelliTech Hackathon: Engineering Smart Solutions hosted *Internationally* by *Universidad Nacional del Altiplano de Puno, Peru* securing *$500 USD* cash prize.<br>
-- 1st place at National level MedTech Hackathon: Nexus Aescode organized by Bharati Vidyapeeth (DU) in collaboration with KCDH IIT Bombay.<br>
-- 2nd prize (1st runner-up) at National level Hackathon: OFFGRID 1.0 organized by D.Y.Patil International University, Pune.<br>
-- Secured Rank 2 in Code debugging competition by IEEE SB BIT.
-- Creative Head @ CSI MMCOE SB
+I'm **Swarada**, a Computer Science student who enjoys moving between analytical problem-solving and building things people can actually use. My interests sit around **AI/ML, backend engineering and full-stack development** — with a creative side that cares about how the final experience comes together.
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>ON MY DESK</sub><br/>
+      <strong>InsightFlow</strong><br/>
+      Currently improving a data-analysis application and working towards a more complete full-stack product.
+    </td>
+    <td width="50%" valign="top">
+      <sub>CURRENT FOCUS</sub><br/>
+      <strong>Build stronger foundations</strong><br/>
+      DSA, Python backend development, databases, practical ML and better software engineering habits.
+    </td>
+  </tr>
+</table>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/swarada-deshpande-811093326/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:swaradadeshpande123@gmail.com) 
+### 02 / SELECTED BUILDS
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=plastic&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=plastic&logo=sqlite&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>01 — MACHINE LEARNING · COMPUTER VISION</sub>
+      <h3>OsteoAI</h3>
+      <p>An explainable risk-screening project exploring routine hand/wrist X-rays and clinical information for osteoporosis-risk research.</p>
+      <p><a href="https://github.com/swaradadeshpande/Osteoporosis-Risk-Detection-System">SOURCE ↗</a> &nbsp;·&nbsp; <a href="https://osteoporosis-risk-detection.vercel.app/">LIVE APP ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <sub>02 — NLP · CLASSIFICATION</sub>
+      <h3>Email Spam Detection</h3>
+      <p>A machine-learning application that analyses email text and classifies messages as spam or legitimate using text-processing techniques.</p>
+      <p><a href="https://github.com/swaradadeshpande/Email-spam-detection-using-ML">SOURCE ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>03 — DEVELOPER TOOLING</sub>
+      <h3>CommitSage</h3>
+      <p>A repository-intelligence project focused on making codebase activity and repository context easier to understand.</p>
+      <p><a href="https://github.com/swaradadeshpande/commitsage-repo-intelligence">SOURCE ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <sub>04 — CURRENTLY IN DEVELOPMENT</sub>
+      <h3>InsightFlow</h3>
+      <p>A data-analysis application I'm actively improving, with the longer-term goal of turning it into a more complete full-stack product.</p>
+      <p><em>Work in progress · More details coming as the build evolves.</em></p>
+    </td>
+  </tr>
+</table>
 
+### 03 / THE TOOLBOX
 
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css,fastapi,react,mysql,mongodb,git,github,vscode&perline=7" alt="Technologies and tools" />
+</p>
 
+<sub>Areas I'm actively strengthening: data structures & algorithms · OOP · APIs · databases · machine learning · software design.</sub>
 
+### 04 / BEYOND THE CODE
 
+- **Creative Head**, CSI-MMCOE Student Branch — bringing design, communication and execution together for student initiatives.
+- **Infosys Springboard Internship** — completed July–September 2026.
+- **Hackathon experience** — first place at a national-level MedTech hackathon; runner-up at IntelliTech and OFFGRID 1.0.
+
+### 05 / FIND ME
+
+<p>
+  <a href="https://www.linkedin.com/in/swarada-deshpande-811093326/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-315A85?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/swaradadeshpande">
+    <img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-26364B?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>Curiosity in. Experiments out. Better builds every iteration.</sub>
+</p>
