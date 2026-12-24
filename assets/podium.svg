@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="t d">
+  <title id="t">Achievements podium</title>
+  <desc id="d">First place at Nexus Aescode MedTech Hackathon; first runner-up at IntelliTech and OFFGRID 1.0; Rank 2 in a code debugging competition; four Bharatanatyam examinations with First Class distinction.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#172C49"/><stop offset=".58" stop-color="#203B60"/><stop offset="1" stop-color="#31547A"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBE3BD"/><stop offset=".55" stop-color="#F2C48F"/><stop offset="1" stop-color="#D99A52"/></linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4F9FF"/><stop offset=".55" stop-color="#BCD0E6"/><stop offset="1" stop-color="#8EA7C4"/></linearGradient>
+    <linearGradient id="barFirst" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4C8CB8"/><stop offset="1" stop-color="#1D3556"/></linearGradient>
+    <linearGradient id="barSecond" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3F5F90"/><stop offset="1" stop-color="#1B3252"/></linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#71D8E7" stop-opacity="0"/><stop offset=".5" stop-color="#71D8E7" stop-opacity=".9"/><stop offset="1" stop-color="#BDA8FF" stop-opacity="0"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#C7DAF0" stroke-opacity=".085"/></pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+    <clipPath id="clip0"><path d="M60,470 V278 Q60,260 78,260 H382 Q400,260 400,278 V470 Z"/></clipPath><clipPath id="clip1"><path d="M430,470 V238 Q430,220 448,220 H752 Q770,220 770,238 V470 Z"/></clipPath><clipPath id="clip2"><path d="M800,470 V278 Q800,260 818,260 H1122 Q1140,260 1140,278 V470 Z"/></clipPath>
+    <style>
+      .rise{transform-box:fill-box;transform-origin:50% 100%;animation:rise 1.3s cubic-bezier(.2,.85,.25,1) both}
+      @keyframes rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+      .fade{animation:fade .9s ease both}
+      @keyframes fade{from{opacity:0}to{opacity:1}}
+      .bob{animation:bob 3.2s ease-in-out infinite alternate}
+      @keyframes bob{from{transform:translateY(0)}to{transform:translateY(-7px)}}
+      .tw{animation:tw 2.4s ease-in-out infinite}
+      @keyframes tw{0%,100%{opacity:.1}50%{opacity:1}}
+      .sweep{transform:skewX(-20deg);transform-box:fill-box;animation:sweep 4.5s ease-in-out infinite}
+      @keyframes sweep{0%{transform:translateX(0) skewX(-20deg)}55%,100%{transform:translateX(620px) skewX(-20deg)}}
+      .run{animation:run 3.5s ease-in-out infinite}
+      @keyframes run{0%{transform:translateX(0);opacity:0}15%{opacity:1}85%{opacity:1}100%{transform:translateX(1060px);opacity:0}}
+    </style>
+  </defs>
+
+  <rect width="1200" height="600" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="600" rx="28" fill="url(#grid)"/>
+  <circle cx="1040" cy="120" r="130" fill="#71D8E7" opacity=".10" filter="url(#glow)"/>
+  <circle cx="150" cy="500" r="120" fill="#BDA8FF" opacity=".12" filter="url(#glow)"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="3" fill="#D5E6F5" opacity=".75">
+    <text x="60" y="64">THE PODIUM</text>
+    <text x="1140" y="64" text-anchor="end">3 HACKATHON PODIUMS</text>
+  </g>
+
+  
+  <g class="rise" style="animation-delay:0.35s">
+    <path d="M60,470 V278 Q60,260 78,260 H382 Q400,260 400,278 V470 Z" fill="url(#barSecond)" stroke="#6C8DFF" stroke-opacity=".55" stroke-width="1.5"/>
+    <text x="348" y="460" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="170" font-weight="800" fill="#FFFFFF" opacity=".06">2</text>
+    <g clip-path="url(#clip0)"><rect class="sweep" style="animation-delay:2.0s" x="-100" y="260" width="110" height="210" fill="url(#sheen)"/></g>
+  </g>
+  <g class="rise" style="animation-delay:0.05s">
+    <path d="M430,470 V238 Q430,220 448,220 H752 Q770,220 770,238 V470 Z" fill="url(#barFirst)" stroke="#71D8E7" stroke-opacity=".55" stroke-width="1.5"/>
+    <text x="718" y="460" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="170" font-weight="800" fill="#FFFFFF" opacity=".06">1</text>
+    <g clip-path="url(#clip1)"><rect class="sweep" style="animation-delay:3.3s" x="270" y="220" width="110" height="250" fill="url(#sheen)"/></g>
+  </g>
+  <g class="rise" style="animation-delay:0.65s">
+    <path d="M800,470 V278 Q800,260 818,260 H1122 Q1140,260 1140,278 V470 Z" fill="url(#barSecond)" stroke="#6C8DFF" stroke-opacity=".55" stroke-width="1.5"/>
+    <text x="1088" y="460" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="170" font-weight="800" fill="#FFFFFF" opacity=".06">2</text>
+    <g clip-path="url(#clip2)"><rect class="sweep" style="animation-delay:4.6s" x="640" y="260" width="110" height="210" fill="url(#sheen)"/></g>
+  </g>
+  <rect x="70" y="470" width="1060" height="2" fill="url(#floor)"/>
+  <circle class="run" cx="70" cy="471" r="4" fill="#71D8E7"/>
+
+  <g class="fade" style="animation-delay:1.35s">
+  <text x="230" y="300" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="3" fill="#71D8E7">1ST RUNNER-UP</text>
+  <text x="230" y="336" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="750" letter-spacing="-.5" fill="#FFFFFF">INTELLITECH</text>
+  <text x="230" y="370" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" fill="#DDEAF6">International Hackathon</text>
+  <text x="230" y="394" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" fill="#DDEAF6">Engineering Smart Solutions</text>
+  <text x="230" y="418" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" fill="#DDEAF6">Universidad Nacional del Altiplano</text>
+  <text x="230" y="442" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" fill="#DDEAF6">de Puno, Peru  ·  $500 USD cash prize</text>
+  </g><g class="fade" style="animation-delay:1.05s">
+  <text x="600" y="260" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="3" fill="#F2C48F">1ST PLACE</text>
+  <text x="600" y="296" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="750" letter-spacing="-.5" fill="#FFFFFF">NEXUS AESCODE</text>
+  <text x="600" y="330" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" fill="#DDEAF6">National MedTech Hackathon</text>
+  <text x="600" y="354" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" fill="#DDEAF6">Bharati Vidyapeeth (DU) in collaboration</text>
+  <text x="600" y="378" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" fill="#DDEAF6">with KCDH IIT Bombay</text>
+  </g><g class="fade" style="animation-delay:1.65s">
+  <text x="970" y="300" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="3" fill="#71D8E7">1ST RUNNER-UP</text>
+  <text x="970" y="336" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="750" letter-spacing="-.5" fill="#FFFFFF">OFFGRID 1.0</text>
+  <text x="970" y="370" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" fill="#DDEAF6">National Hackathon</text>
+  <text x="970" y="394" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" fill="#DDEAF6">D. Y. Patil International</text>
+  <text x="970" y="418" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" fill="#DDEAF6">University, Pune</text>
+  </g>
+  
+  <g class="fade" style="animation-delay:1.25s">
+    <g class="bob" style="animation-delay:0.0s">
+      <circle cx="230" cy="216" r="46" fill="#BDA8FF" opacity=".22" filter="url(#glow)"/>
+      <circle cx="230" cy="216" r="30" fill="url(#silver)"/>
+      <circle cx="230" cy="216" r="23" fill="none" stroke="#172C49" stroke-opacity=".35" stroke-width="2"/>
+      <text x="230" y="225" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="800" fill="#172C49">2</text>
+    </g>
+  </g>
+  <g class="fade" style="animation-delay:0.9500000000000001s">
+    <g class="bob" style="animation-delay:0.5s">
+      <circle cx="600" cy="176" r="46" fill="#F2C48F" opacity=".22" filter="url(#glow)"/>
+      <circle cx="600" cy="176" r="30" fill="url(#gold)"/>
+      <circle cx="600" cy="176" r="23" fill="none" stroke="#172C49" stroke-opacity=".35" stroke-width="2"/>
+      <text x="600" y="185" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="800" fill="#172C49">1</text>
+    </g>
+  </g>
+  <g class="fade" style="animation-delay:1.55s">
+    <g class="bob" style="animation-delay:1.0s">
+      <circle cx="970" cy="216" r="46" fill="#BDA8FF" opacity=".22" filter="url(#glow)"/>
+      <circle cx="970" cy="216" r="30" fill="url(#silver)"/>
+      <circle cx="970" cy="216" r="23" fill="none" stroke="#172C49" stroke-opacity=".35" stroke-width="2"/>
+      <text x="970" y="225" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="800" fill="#172C49">2</text>
+    </g>
+  </g>
+  <path class="tw" style="animation-delay:0s" d="M548,143 L550,148 L555,150 L550,152 L548,157 L546,152 L541,150 L546,148 Z" fill="#F2C48F"/><path class="tw" style="animation-delay:0.6s" d="M655,133 L657,138 L662,140 L657,142 L655,147 L653,142 L648,140 L653,138 Z" fill="#F2C48F"/><path class="tw" style="animation-delay:1.2s" d="M676,198 L678,203 L683,205 L678,207 L676,212 L674,207 L669,205 L674,203 Z" fill="#F2C48F"/><path class="tw" style="animation-delay:1.8s" d="M528,193 L530,198 L535,200 L530,202 L528,207 L526,202 L521,200 L526,198 Z" fill="#F2C48F"/>
+
+  <g class="fade" style="animation-delay:1.8s">
+    <rect x="60" y="505" width="530" height="64" rx="16" fill="#FFFFFF" fill-opacity=".06" stroke="#9FC5E8" stroke-opacity=".3"/>
+    <circle cx="98" cy="537" r="18" fill="url(#silver)"/>
+    <text x="98" y="544" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="800" fill="#172C49">2</text>
+    <text x="132" y="531" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="3" fill="#71D8E7">RANK 2</text>
+    <text x="132" y="553" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" fill="#FFFFFF">Code Debugging Competition  ·  IEEE SB BIT</text>
+
+    <rect x="610" y="505" width="530" height="64" rx="16" fill="#FFFFFF" fill-opacity=".06" stroke="#9FC5E8" stroke-opacity=".3"/>
+    <g transform="translate(648 537)"><ellipse cx="0" cy="-9" rx="5" ry="10" fill="#BDA8FF" opacity=".9" transform="rotate(0)"/><ellipse cx="0" cy="-9" rx="5" ry="10" fill="#71D8E7" opacity=".9" transform="rotate(90)"/><ellipse cx="0" cy="-9" rx="5" ry="10" fill="#BDA8FF" opacity=".9" transform="rotate(180)"/><ellipse cx="0" cy="-9" rx="5" ry="10" fill="#71D8E7" opacity=".9" transform="rotate(270)"/><circle r="3.5" fill="#F2C48F"/></g>
+    <text x="682" y="531" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="3" fill="#71D8E7">BHARATANATYAM</text>
+    <text x="682" y="553" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" fill="#FFFFFF">4 examinations  ·  First Class distinction</text>
+  </g>
+</svg>

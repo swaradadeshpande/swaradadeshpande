@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="24" viewBox="0 0 1400 24" role="presentation" aria-hidden="true">
+  <defs>
+    <linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#71D8E7" stop-opacity="0"/><stop offset=".25" stop-color="#71D8E7"/><stop offset=".75" stop-color="#BDA8FF"/><stop offset="1" stop-color="#BDA8FF" stop-opacity="0"/></linearGradient>
+    <filter id="g" x="-300%" y="-300%" width="700%" height="700%"><feGaussianBlur stdDeviation="5"/></filter>
+    <style>
+      .dot{animation:travel 6s ease-in-out infinite}
+      @keyframes travel{0%{transform:translateX(0);opacity:0}12%{opacity:1}88%{opacity:1}100%{transform:translateX(1260px);opacity:0}}
+    </style>
+  </defs>
+  <rect x="70" y="11" width="1260" height="2" rx="1" fill="url(#ln)" opacity=".75"/>
+  <g class="dot">
+    <circle cx="70" cy="12" r="9" fill="#71D8E7" opacity=".55" filter="url(#g)"/>
+    <circle cx="70" cy="12" r="4" fill="#71D8E7"/>
+  </g>
+</svg>
