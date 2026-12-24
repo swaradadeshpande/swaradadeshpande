@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="214" height="52" viewBox="0 0 214 52" role="img" aria-label="ALL PROJECTS">
+  <defs>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1B3556"/><stop offset="1" stop-color="#2B4A70"/></linearGradient>
+    <linearGradient id="e" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#BDA8FF" stop-opacity="0"/><stop offset=".5" stop-color="#BDA8FF"/><stop offset="1" stop-color="#BDA8FF" stop-opacity="0"/></linearGradient>
+    <style>
+      .race{stroke-dasharray:70 330;animation:race 3.2s linear infinite}
+      @keyframes race{to{stroke-dashoffset:-400}}
+      .ic{animation:bob 2.6s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+      @keyframes bob{from{transform:scale(1)}to{transform:scale(1.14)}}
+    </style>
+  </defs>
+  <rect x=".5" y=".5" width="213" height="51" rx="26" fill="url(#b)" stroke="#31547A"/>
+  <rect class="race" x="1.5" y="1.5" width="211" height="49" rx="25" fill="none" stroke="#BDA8FF" stroke-width="2.5" stroke-linecap="round" pathLength="400"/>
+  <g class="ic"><circle cx="42" cy="26" r="15" fill="#3A3F7A"/><g fill="#fff"><rect x="35" y="19" width="6" height="6" rx="1.5"/><rect x="43" y="19" width="6" height="6" rx="1.5"/><rect x="35" y="27" width="6" height="6" rx="1.5"/><rect x="43" y="27" width="6" height="6" rx="1.5"/></g></g>
+  <text x="76" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2.4" font-weight="600" fill="#EAF3FC">ALL PROJECTS</text>
+</svg>

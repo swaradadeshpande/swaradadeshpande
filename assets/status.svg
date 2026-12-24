@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="44" viewBox="0 0 420 44" role="img" aria-label="Currently building InsightFlow">
+  <defs>
+    <style>
+      .ring{animation:ring 2s ease-out infinite;transform-box:fill-box;transform-origin:center}
+      @keyframes ring{from{transform:scale(.6);opacity:.8}to{transform:scale(2.4);opacity:0}}
+      .bar{animation:bar 2.8s ease-in-out infinite}
+      @keyframes bar{0%{transform:translateX(-140px)}100%{transform:translateX(420px)}}
+    </style>
+    <clipPath id="c"><rect x=".5" y=".5" width="419" height="43" rx="22"/></clipPath>
+  </defs>
+  <rect x=".5" y=".5" width="419" height="43" rx="22" fill="#172C49" stroke="#31547A"/>
+  <g clip-path="url(#c)"><rect class="bar" x="0" y="41" width="140" height="3" fill="#71D8E7" opacity=".8"/></g>
+  <circle class="ring" cx="28" cy="22" r="5" fill="#71D8E7"/><circle cx="28" cy="22" r="5" fill="#71D8E7"/>
+  <text x="46" y="27" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2.4" fill="#71D8E7">CURRENTLY BUILDING</text>
+  <text x="225" y="27" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="1" fill="#FFFFFF" font-weight="700">·  InsightFlow</text>
+</svg>
