@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/typing.svg" alt="Building data-driven apps with Python and Java · Exploring AI/ML, data and software development · Hackathon winner, data storyteller, Creative Head" width="760" />
+  <img src="assets/typing.svg" alt="Building data-driven apps with Python · Exploring AI/ML, data and software development · Hackathon winner, data storyteller, Creative Head" width="760" />
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/ticker.svg" alt="Python, Java, C++, Machine Learning, Data Visualization, FastAPI, Full-stack, DSA, UI Design, Storytelling" width="100%" />
+  <img src="assets/ticker.svg" alt="Python, Java, FastAPI, Machine Learning, Data Visualization, Full-stack, DSA, Design, Storytelling" width="100%" />
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="" />
@@ -28,7 +28,7 @@
 
 I'm **Swarada**, a Computer Science student who enjoys moving between analytical problem-solving and building things people can actually use. My interests sit around **AI/ML, data and software development** — with a creative side that cares about how the final experience comes together.
 
-> **CURRENT FOCUS —** building stronger foundations: DSA, Python and Java, databases, practical ML and better software engineering habits.
+> **CURRENT FOCUS —** building stronger foundations: DSA, Python, databases, practical ML and better software engineering habits.
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -88,7 +88,7 @@ I'm **Swarada**, a Computer Science student who enjoys moving between analytical
 ### 05 / THE TOOLBOX
 
 <p align="center">
-  <img src="assets/techstack.svg" alt="Python, Java, C++, C, JavaScript, TypeScript, HTML5, CSS, React, FastAPI, NumPy, Pandas, Matplotlib, Jupyter, MySQL, MongoDB, Git, GitHub, Figma, Canva" width="100%" />
+  <img src="assets/techstack.svg" alt="Python, C++, C, JavaScript, TypeScript, HTML5, CSS, React, FastAPI, NumPy, Pandas, Matplotlib, Jupyter, MySQL, MongoDB, Git, GitHub, Figma, Canva" width="100%" />
 </p>
 
 <p align="center"><sub>Areas I'm actively strengthening: data structures & algorithms · OOP · APIs · databases · machine learning · software design.</sub></p>
